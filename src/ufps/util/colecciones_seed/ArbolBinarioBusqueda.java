@@ -216,6 +216,25 @@ public class ArbolBinarioBusqueda <T> extends ArbolBinario<T> {
         }
     }
     
+    /*
+    public T get(NodoBin<T> r, T info){
+        if(r==null)
+            return (null);
+        if(r.getInfo().equals(info))
+            return r;
+        else
+        {
+            NodoBin<T> aux = (r.getIzq()==null)?null:buscar(r.getIzq(),info);
+            if(aux!=null)
+                return (aux);
+            else
+                return (r.getDer()==null)?null:buscar(r.getDer(),info);
+        }
+    }    
+    */
+
+    
+    
     /**
      * Metodo que retorna un iterador con las hojas del Arbol Binario de Busqueda. <br>
      * <b>post: </b> Se retorno un iterador con las hojas del Arbol Binario de Busqueda.<br>

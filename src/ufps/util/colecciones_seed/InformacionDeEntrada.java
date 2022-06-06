@@ -18,7 +18,7 @@ package ufps.util.colecciones_seed;
  * @version 1.0
  */
 
-public class InformacionDeEntrada  <Clave, T > extends Object{
+public class InformacionDeEntrada  <Clave, T > extends Object implements Comparable{
     
     ////////////////////////////////////////////////////////////
     // InformacionDeEntrada - Atributos ////////////////////////////////////
@@ -110,5 +110,18 @@ public class InformacionDeEntrada  <Clave, T > extends Object{
         return (this.clave.equals(x.getClave()));
     }
        
+    @Override
+        public int compareTo(Object obj) {
+            InformacionDeEntrada<Clave, T> other = (InformacionDeEntrada<Clave, T>) obj;
+
+            if (this==null) {
+                throw new RuntimeException("");  //ponga msg
+            }
+            if (other==null) {
+                throw new RuntimeException("");  //ponga msg
+            }
+            int comparador = ((Comparable)this.getClave()).compareTo(other.getClave());
+            return comparador;
+    }    
     
 }

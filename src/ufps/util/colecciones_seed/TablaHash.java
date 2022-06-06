@@ -186,6 +186,8 @@ public class TablaHash <Clave, T > {
         int hcode=clave.hashCode();
         double num= ((Math.sqrt(5.0) - 1.0)/2.0);//numero que se utiliza para mejor distribucion de las entradas en la tabla hash.
         double t = (Math.abs( hcode ) * num);//(this.numeroDatos+1); //valor absoluto de hash de objeto 
+        //int hcode= clave;
+        //int t = (Math.abs( hcode ) %11);
         return ((int) ((t - (int)t) *( this.numeroSlots) ));
     }
         
